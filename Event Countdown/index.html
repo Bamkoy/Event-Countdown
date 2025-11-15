@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Event CountDown</title>
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+    
+    <div class="container">
+        <h1 class="event-title" id="eventTitle">New Year 2026</h1>
+        <p class="event-date" id="eventDate">January 1, 2026</p>
+        
+        <div class="countdown" id="countdown">
+            <div class="time-unit">
+                <div class="progress-ring"></div>
+                <div class="time-value" id="days">00</div>
+                <div class="time-label">Days</div>
+            </div>
+            <div class="time-unit">
+                <div class="progress-ring"></div>
+                <div class="time-value" id="hours">00</div>
+                <div class="time-label">Hours</div>
+            </div>
+            <div class="time-unit">
+                <div class="progress-ring"></div>
+                <div class="time-value" id="minutes">00</div>
+                <div class="time-label">Minutes</div>
+            </div>
+            <div class="time-unit">
+                <div class="progress-ring"></div>
+                <div class="time-value" id="seconds">00</div>
+                <div class="time-label">Seconds</div>
+            </div>
+        </div>
+
+        <div class="message" id="message"></div>
+        
+        <button class="edit-btn" onclick="openModal()">Edit Event</button>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2 style="color: white; margin-bottom: 20px;">Customize Your Event</h2>
+            <label>Event Name</label>
+            <input type="text" id="titleInput" placeholder="Enter event name">
+            <label>Event Date</label>
+            <input type="datetime-local" id="dateInput">
+            <div class="modal-buttons">
+                <button class="save-btn" onclick="saveEvent()">Save</button>
+                <button class="cancel-btn" onclick="closeModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+    <div class="ground-silhouette"></div>
+<script src="main.js"></script>
+</body>
+</html>
